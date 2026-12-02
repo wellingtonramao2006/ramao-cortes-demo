@@ -1,0 +1,5 @@
+customtkinter
+Pillow
+matplotlib
+qrcode[pil]
+sqlcipher3==0.6.5
